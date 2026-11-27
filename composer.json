@@ -1,6 +1,6 @@
 {
     "name": "hryvinskyi/magento2-free-gift-pack",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "description": "Free gift for every step of spending for Magento 2: a cart price rule action that adds gift products to the cart at no charge, its admin settings, and a storefront progress bar that shows the shopper how far the cart is from the next gift.",
     "type": "metapackage",
     "require": {
@@ -9,7 +9,7 @@
         "hryvinskyi/magento2-free-gift": "1.1.*",
         "hryvinskyi/magento2-free-gift-admin-ui": "1.1.*",
         "hryvinskyi/magento2-free-gift-frontend": "1.1.*",
-        "hryvinskyi/magento2-cart-progress-bar": "1.1.*"
+        "hryvinskyi/magento2-cart-progress-bar": "1.2.*"
     },
     "authors": [
         {
