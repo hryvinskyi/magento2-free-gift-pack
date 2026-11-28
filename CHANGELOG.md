@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.5] - 2026-11-28
+
+### Changed
+- Requires `hryvinskyi/magento2-free-gift-frontend` 1.3.* (1.3.0 shows a Free gift badge on every gift line of the
+  minicart and the cart page on any theme built on Blank or Luma, and hides the gift line's quantity and actions).
+
 ## [1.1.4] - 2026-11-28
 
 ### Changed

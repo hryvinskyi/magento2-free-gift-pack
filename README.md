@@ -14,7 +14,7 @@ It installs:
 - `hryvinskyi/magento2-free-gift-api`, the published contracts: the rule action, the gift SKUs of a rule, the gift lines of a cart and the gift state stored on a cart;
 - `hryvinskyi/magento2-free-gift`, the core: the action **Free gift for every X spent**, the spent amount, and the gift lines kept in line with what the cart earns;
 - `hryvinskyi/magento2-free-gift-admin-ui`, the field **Free Gift SKUs** on the cart price rule form and the settings under **Stores › Configuration › Sales › Free Gift**;
-- `hryvinskyi/magento2-free-gift-frontend`, the spent amount and the gift line mark in the `cart` customer-data section, the free gift goal of the bar and the view model for the cart page;
+- `hryvinskyi/magento2-free-gift-frontend`, the spent amount and the gift line mark in the `cart` customer-data section, the free gift goal of the bar, and the free gift badge on gift lines in the minicart and on the cart page;
 - `hryvinskyi/magento2-cart-progress-bar`, the bar itself, which knows no kind of goal: other modules contribute goals to it.
 
 Nothing is on after installation. To offer a gift:
